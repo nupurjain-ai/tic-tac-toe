@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Tic Tac Toe</h1>
+
+    <div class="controls">
+      <label for="mode">Opponent</label>
+      <select id="mode">
+        <option value="random">Random bot (easy)</option>
+        <option value="smart">Unbeatable bot (hard)</option>
+        <option value="human">Friend (2 players)</option>
+      </select>
+    </div>
+
+    <p id="status" aria-live="polite">Your turn (X)</p>
+
+    <div id="board" role="grid" aria-label="Tic tac toe board"></div>
+
+    <div class="score">
+      <span>X: <strong id="score-x">0</strong></span>
+      <span>Draws: <strong id="score-draw">0</strong></span>
+      <span>O: <strong id="score-o">0</strong></span>
+    </div>
+
+    <button id="restart">New game</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
