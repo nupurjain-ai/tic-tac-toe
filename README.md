@@ -16,6 +16,4 @@ The score is kept until you change the opponent.
 
 ## Files
 
-- `index.html`: the page layout
-- `style.css`: the styling
-- `script.js`: the game logic and the bots
+Everything is in `index.html`: the page layout, the styling (in the `<style>` tag) and the game logic and bots (in the `<script>` tag). Because it is one file, it works however you open it, even on its own.
